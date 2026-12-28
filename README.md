@@ -19,3 +19,7 @@ I'm a self-taught developer curious about how systems work and what can be built
 ## Where to find me
 
 Follow along through my repositories as I learn, build, and improve.
+
+
+
+yes this readme is made with ai lol
